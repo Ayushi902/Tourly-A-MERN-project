@@ -1,7 +1,7 @@
 # 🌍 Tourly - A MERN Project
 
 Tourly is a full-stack MERN (MongoDB, Express.js, React, Node.js) application that provides an interactive and user-friendly platform for exploring and booking tours.  
-It is designed to showcase modern web development practices with clean UI and responsive design.
+It is designed to showcase modern web development practices with clean UI and responsive design in a more interactive way.
 
 ---
 
